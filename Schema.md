@@ -1,4 +1,3 @@
-# Database Schema
 [Link to schema](https://drawsql.app/app-academy-30/diagrams/dnd-instruments/embed)
 
 ***
